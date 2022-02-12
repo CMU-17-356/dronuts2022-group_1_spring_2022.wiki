@@ -1,0 +1,5 @@
+### Sean
+[Customer Prototype](https://github.com/CMU-17-356/dronuts2022-group_1_spring_2022/files/8054474/dronuts_customer_prototype_Sean.pdf)
+
+[Employee Prototype](https://github.com/CMU-17-356/dronuts2022-group_1_spring_2022/files/8054476/dronuts_employee_prototype_Sean.pdf)
+
