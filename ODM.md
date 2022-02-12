@@ -1,0 +1,48 @@
+### Order
+```
+{
+    "id": Number, // Unique Identifier for each order
+    "customerId": Number, // ID of the ordering customer
+    "items": [Number], // IDs of store items in the order
+    "address": String, // Delivery Address
+    "timeStamp": Date, // Time when the order is generated
+}
+
+{
+    "id": 42, 
+    "customerId": 144, 
+    "items": [1, 1, 2, 3, 4],
+    "address": "5032 Forbes Ave",
+    "timeStamp": "2022-1-15-1600EST",
+}
+```
+
+### Drone
+```
+{
+    "id": Number, // Unique Identifier for each drone
+    "nickname": ?String, // Fun names for drones, optional
+    "active": Boolean, // Whether the drone is out on delivery
+}
+
+{
+    "id": 15,
+    "nickname": "gyro",
+    "active": true,
+}
+```
+
+### Order Status
+```
+{
+    "orderId": Number, // ID of the order concerned
+    "droneId": Number, // ID of the drone assigned for delivery
+    "status": Enum [Pending, Packing, InFlight, Complete], // The order's delivery status
+}
+
+{
+    "orderId": 10,
+    "droneId": 1,
+    "status": "InFlight",
+}
+```
