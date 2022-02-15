@@ -1,13 +1,13 @@
 ### Customer 
 ```
 {
-    "username" : String,         // Unique Identifier
+    "username" : String,         // Unique identifier
     “password” : String          // Salted, Hashed Password.
-    “first_name” : String,       // 
-    "last_name" : String,        //
-    "default_address" : ?String, // Optional
-    "email" : ?String,           // Optional
-    "phone_number" : String,     // 
+    “first_name” : String,       // User's first name
+    "last_name" : String,        // User's last name
+    "default_address" : ?String, // User's default address, Optional
+    "email" : ?String,           // User's email, Optional
+    "phone_number" : String,     // User's phone number 
 }
 
 
