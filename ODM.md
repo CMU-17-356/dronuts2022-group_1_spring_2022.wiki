@@ -48,13 +48,13 @@
 {
     "id": Number, // Unique Identifier for each drone
     "nickname": ?String, // Fun names for drones, optional
-    "active": Boolean, // Whether the drone is out on delivery
+    "active": Boolean // Whether the drone is out on delivery
 }
 
 {
     "id": 15,
     "nickname": "gyro",
-    "active": true,
+    "active": true
 }
 ```
 
@@ -63,12 +63,29 @@
 {
     "orderId": Number, // ID of the order concerned
     "droneId": Number, // ID of the drone assigned for delivery
-    "status": Enum [Pending, Packing, InFlight, Complete], // The order's delivery status
+    "status": Enum [Pending, Packing, InFlight, Complete] // The order's delivery status
 }
 
 {
     "orderId": 10,
     "droneId": 1,
-    "status": "InFlight",
+    "status": "InFlight"
+}
+```
+
+### Store Item
+```
+{
+    "id" : Number,           // Unique identifier for the store item
+    "name" : String,         // Name of item
+    "price" : Number,        // Price of item
+    "current_stock": Number  // Current stock of item
+}
+
+{
+    "id" : 1,
+    "name" : "Glazed Donut",
+    "price" : 1.30,
+    "current_stock": 92
 }
 ```
