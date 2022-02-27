@@ -29,7 +29,7 @@
 {
     "id": Number, // Unique Identifier for each order
     "customerId": Number, // ID of the ordering customer
-    "items": [Number], // IDs of store items in the order
+    "items": [{Number, Number}], // IDs of store items in the order and quantities {itemid, quantity}
     "address": String, // Delivery Address
     "timeStamp": Date // Time when the order is generated
 }
@@ -37,7 +37,7 @@
 {
     "id": 42, 
     "customerId": 144, 
-    "items": [1, 1, 2, 3, 4],
+    "items": [{1,2}, {2,1}, {3,1}, {4,5}],
     "address": "5032 Forbes Ave",
     "timeStamp": "2022-1-15-1600EST"
 }
