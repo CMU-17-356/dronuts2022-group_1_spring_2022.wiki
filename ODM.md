@@ -37,7 +37,7 @@
 {
     "id": 42, 
     "customerId": 144, 
-    "items": [{1,2}, {2,1}, {3,1}, {4,5}],
+    "items": [{itemId: 1, quantity: 2}, {itemId: 2, quantity: 1}, {itemId: 3, quantity: 1}, {itemId: 4, quantity: 5}],
     "address": "5032 Forbes Ave",
     "timeStamp": "2022-1-15-1600EST"
 }
